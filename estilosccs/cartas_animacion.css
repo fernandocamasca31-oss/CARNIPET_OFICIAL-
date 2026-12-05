@@ -1,0 +1,58 @@
+@charset "utf-8";
+/* CSS Document */
+
+.imagen-entrada {
+    width: 335px;
+    height: 400px;
+    object-fit: contain;
+
+    animation: subir 1s ease-out forwards;
+}
+
+@keyframes subir {
+    from {
+        transform: translateY(100px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+
+.imagen-hover {
+    position: relative;
+    width: 335px;
+    height: 400px;
+    overflow: hidden;
+}
+
+.imagen-hover img {
+    position: absolute;
+    width: 335px;
+    height: 400px;
+    object-fit: contain;
+    top: 0;
+    left: 0;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.imagen-original {
+    opacity: 1;
+}
+
+.imagen-secundaria {
+    opacity: 0;
+}
+
+.imagen-hover:hover .imagen-secundaria {
+    opacity: 1;
+}
+
+.imagen-hover:hover .imagen-original {
+    opacity: 0;
+}
+
+

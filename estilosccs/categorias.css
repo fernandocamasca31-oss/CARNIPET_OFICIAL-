@@ -1,0 +1,19 @@
+@charset "utf-8";
+/* CSS Document */
+
+
+.contenedor-imagen {
+    width: 250px;
+    height: 400px;
+}
+
+.contenedor-imagen img {
+    width: 250px;
+    height: 400px;
+    object-fit: cover;
+    transition: transform 0.2s ease;
+}
+
+.contenedor-imagen img:hover {
+    transform: translateY(-12px);
+}

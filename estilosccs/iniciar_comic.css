@@ -1,0 +1,56 @@
+
+.container{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    max-width: 100%;
+    background-color: rgb(145, 223, 0);
+    overflow: hidden;
+}
+.image-container{
+    flex: 1;
+}
+.image-container img{
+    width: 100%;
+    height: auto;
+    display: block;
+    padding: 0 50px;
+}
+.text-container{
+    flex: 1;
+    padding: 40px;
+    flex-direction: column;
+    justify-content: center;
+}
+.text-container h2{
+    font-size: 2rem;
+    color: rgb(0, 0, 0);
+}
+.text-container p{
+    font-size: 1rem;
+    color: rgb(0, 0, 0);
+    line-height: 1.6;
+}
+
+h1{
+    display: inline-block;
+    background-color: rgb(80, 0, 0);
+    border-radius: 15px;
+    color: rgb(48, 48, 48);
+    padding: 15px;
+
+}h1:hover{
+    background-color: rgb(157, 4, 4);
+    transition: 0.3s;
+    color:white;
+}
+a {
+  color: #3f3f3f;
+  text-decoration: none; 
+}
+
+a:hover{
+  transition: 0.3s;
+  text-decoration: none;
+  color: #ffffff;
+}

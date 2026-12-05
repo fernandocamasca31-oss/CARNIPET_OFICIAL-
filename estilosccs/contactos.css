@@ -1,0 +1,137 @@
+*{
+    margin: 1px;
+    padding: 1px;
+    box-sizing: border-box;
+}
+body{
+font-family: sans-serif;
+display: flex;
+justify-content: center;
+min-height: 100vh;
+align-items: center;
+padding: 20px;
+background-image: url(..//img/contactos_fondo.jpg);
+background-position: center;
+background-repeat: no-repeat;
+background-size: cover;
+}
+.container{
+    width: 100%;
+    max-width: 450px;
+}
+form{
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+    width: 100%;
+    box-shadow: 0 10px 25px rgb(12, 41, 0);
+}
+h2{
+    color: rgb(51, 191, 0);
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+    text-align: center;
+    font-family: sans-serif;
+}
+h2 i{
+    margin-right: 10px;
+}
+.subtitle{
+    color: rgb(0, 63, 10);
+    font-size: 0.9rem;
+    text-align: center;
+    margin-bottom: 25px;
+    line-height: 1.4;
+}
+.input-group{
+    display: flex;
+    flex-direction: column;
+}
+.label{
+    color: rgb(174, 255, 0);
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+}
+.label i{
+    margin-right: 8px;
+    width: 15px;
+}
+input, textarea{
+    padding: 12px 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    background-color: rgb(197, 197, 197);
+    width: 100%;
+    border: 2px;
+}
+input:focus, textarea:focus{
+    border-color: rgb(92, 212, 0);
+    box-shadow: 0 10px 25px rgb(138, 224, 0);
+    transition: 0.5s;
+}
+input::placeholder, textarea::placeholder{
+    color: rgb(29, 96, 0);
+}
+.form-links{
+    display: flex;
+    margin-bottom: 25px;
+    justify-content: space-between;
+}
+.form-links a{
+    color: rgb(19, 55, 0);
+    font-size: 0.9;
+    font-family: sans-serif;
+}
+.form-links a:hover{
+    color: rgb(196, 0, 0);
+    transition: 1s;
+}
+.btn{
+    padding: 14px;
+    font-size: 1rem;
+    color: rgb(48, 48, 48);
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+    background-color: rgb(0, 45, 5);
+}
+.btn:hover{
+    background-color: rgb(59, 168, 0);
+    color: white;
+    transition: 1s;
+}
+/*REPONSIVE MÓVIL*/
+@media (max-width: 450px){
+    form{
+        padding: 25px;
+    }
+    h2{
+        font-size: 1.5rem;
+    }
+    .form-links{
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+}
+@media (max-width: 600px) {
+    nav ul {
+        gap: 15px;
+    }
+
+    nav ul li a {
+        font-size: 13px;
+    }
+
+    .container {
+        padding: 25px 15px;
+    }
+
+    .container form {
+        padding: 20px;
+    }
+}

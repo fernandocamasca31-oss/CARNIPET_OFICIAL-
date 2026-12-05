@@ -1,0 +1,333 @@
+
+/* CONFIGURACIÓN GENERAL */
+.pagina-lion {
+    width: 100%;
+    max-width: 1400px;
+    margin: auto;
+    padding: 20px;
+    color: white;
+}
+
+/* NOMBRE DEL PERSONAJE */
+.nombre-personaje {
+    width: 100%;
+    text-align: center;
+    margin: 20px 0 35px;
+}
+
+.nombre-personaje h1 {
+    color: #3DCF02;
+    font-family: Arial, sans-serif;
+    font-size: 55px;
+    font-weight: normal;
+    margin: 0;
+}
+
+/* PRESENTACIÓN DE LION */
+.presentacion-lion {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 30% 70%;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+/* IMAGEN DEL PERSONAJE */
+.imagen-lion {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.imagen-lion img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* PANEL DE INFORMACIÓN */
+.panel-lion {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.panel-lion a {
+    display: block;
+    width: 100%;
+}
+
+.panel-lion img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* TÍTULO DEL BOCETO */
+.titulo-boceto {
+    width: 100%;
+    text-align: center;
+    margin: 40px 0 25px;
+}
+
+.titulo-boceto h2 {
+    color: #3DCF02;
+    font-family: "Cascadia Code", monospace;
+    font-size: 45px;
+    font-weight: normal;
+    margin: 0;
+}
+
+/* IMAGEN DEL BOCETO */
+.imagen-boceto {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin: 25px auto;
+}
+
+.imagen-boceto img {
+    width: 100%;
+    max-width: 990px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* IMAGEN DESCRIPTIVA */
+.descripcion-boceto {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin: 40px auto 15px;
+}
+
+.descripcion-boceto img {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* FRASE */
+.frase-personaje {
+    width: 100%;
+    text-align: center;
+    margin: 10px auto 45px;
+}
+
+.frase-personaje p {
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    font-style: italic;
+    margin: 0;
+}
+
+/* PRODUCTO */
+.producto-lion {
+    width: 100%;
+    min-height: 400px;
+    background-color: #86ce02;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding: 30px;
+    margin: 30px auto;
+}
+
+.producto-imagen,
+.producto-texto {
+    width: 50%;
+}
+
+.producto-imagen {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.producto-imagen img {
+    width: 100%;
+    max-width: 550px;
+    height: auto;
+    object-fit: contain;
+}
+
+.producto-texto {
+    text-align: center;
+}
+
+.producto-texto h2 {
+    font-size: 35px;
+}
+
+.producto-texto p {
+    font-size: 19px;
+}
+
+.producto-texto b {
+    display: block;
+    font-size: 25px;
+    margin: 20px;
+}
+
+.producto-texto a {
+    display: inline-block;
+    padding: 14px 25px;
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.producto-texto a:hover {
+    background-color: #cf0202;
+}
+
+
+/* TABLETS */
+@media (max-width: 900px) {
+
+    .presentacion-lion {
+        grid-template-columns: 30% 70%;
+    }
+
+    .nombre-personaje h1 {
+        font-size: 45px;
+    }
+
+    .titulo-boceto h2 {
+        font-size: 38px;
+    }
+
+    .producto-lion {
+        gap: 15px;
+    }
+
+    .producto-texto h2 {
+        font-size: 28px;
+    }
+}
+
+
+/* CELULARES */
+@media (max-width: 600px) {
+
+    .pagina-lion {
+        padding: 15px;
+    }
+
+    /* NOMBRE */
+    .nombre-personaje {
+        margin: 15px 0 25px;
+    }
+
+    .nombre-personaje h1 {
+        font-size: 38px;
+    }
+
+    /* IMAGEN DEL PERSONAJE Y PANEL EN VERTICAL */
+    .presentacion-lion {
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+        margin-bottom: 35px;
+    }
+
+    .imagen-lion {
+        width: 100%;
+    }
+
+    .imagen-lion img {
+        width: 75%;
+        max-width: 300px;
+    }
+
+    .panel-lion {
+        width: 100%;
+    }
+
+    .panel-lion img {
+        width: 100%;
+    }
+
+    /* BOCETO */
+    .titulo-boceto {
+        margin: 30px 0 20px;
+    }
+
+    .titulo-boceto h2 {
+        font-size: 30px;
+    }
+
+    .imagen-boceto {
+        margin: 20px auto;
+    }
+
+    .imagen-boceto img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* DESCRIPCIÓN */
+    .descripcion-boceto {
+        margin: 30px auto 15px;
+    }
+
+    .descripcion-boceto img {
+        width: 100%;
+    }
+
+    /* FRASE */
+    .frase-personaje {
+        margin: 15px auto 35px;
+    }
+
+    .frase-personaje p {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    /* PRODUCTO EN VERTICAL */
+    .producto-lion {
+        flex-direction: column;
+        padding: 15px 5px;
+        gap: 15px;
+        min-height: auto;
+    }
+
+    .producto-imagen,
+    .producto-texto {
+        width: 100%;
+    }
+
+    .producto-imagen img {
+        width: 90%;
+        max-width: 350px;
+    }
+
+    .producto-texto {
+        padding: 10px;
+    }
+
+    .producto-texto h2 {
+        font-size: 27px;
+    }
+
+    .producto-texto p {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .producto-texto b {
+        font-size: 23px;
+    }
+}

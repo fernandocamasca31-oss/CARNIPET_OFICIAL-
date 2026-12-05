@@ -1,0 +1,78 @@
+@charset "utf-8";
+/* CSS Document */
+
+
+/* Celda de cada imagen */
+.celda {
+    width: 333px;
+    height: 200px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+/* Imagen de la galería */
+.imagen {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+/* Efecto al pasar el ratón */
+.imagen:hover {
+    transform: translateY(-5px) scale(1.03);
+}
+
+/* Fondo oscuro transparente */
+.visor {
+    display: none;
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.85);
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+/* Imagen ampliada */
+#imagenGrande {
+    max-width: 85%;
+    max-height: 85%;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border-radius: 5px;
+    animation: aparecer 0.3s ease;
+}
+
+/* Botón X */
+.cerrar {
+    position: absolute;
+    top: 15px;
+    right: 30px;
+    color: white;
+    font-size: 45px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.cerrar:hover {
+    color: #ff4444;
+}
+
+/* Animación de entrada */
+@keyframes aparecer {
+    from {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}

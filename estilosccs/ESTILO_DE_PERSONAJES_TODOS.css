@@ -1,0 +1,223 @@
+
+/* CONTENEDOR GENERAL */
+.oswal-page {
+    width: 100%;
+    max-width: 1500px;
+    margin: auto;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+/* TÍTULO */
+.oswal-titulo {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.oswal-titulo h1 {
+    color: #3DCF02;
+    font-size: 55px;
+}
+
+/* PANEL SUPERIOR */
+.oswal-panel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.oswal-personaje {
+    width: 25%;
+    display: flex;
+    justify-content: center;
+}
+
+.oswal-personaje img {
+    width: 80%;
+    height: auto;
+}
+
+.oswal-panel-general {
+    width: 75%;
+    display: flex;
+    justify-content: center;
+}
+
+.oswal-panel-general img {
+    width: 100%;
+    height: auto;
+}
+
+/* SUBTÍTULO */
+.oswal-subtitulo {
+    text-align: center;
+    margin: 35px 0;
+}
+
+.oswal-subtitulo h2 {
+    color: #3DCF02;
+    font-family: "Cascadia Code ExtraLight", monospace;
+    font-size: 40px;
+}
+
+/* BOCETO */
+.oswal-boceto {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.oswal-boceto img {
+    width: 90%;
+    max-width: 1200px;
+    height: auto;
+}
+
+/* DESCRIPCIÓN */
+.oswal-descripcion {
+    width: 100%;
+    text-align: center;
+    margin: 40px 0;
+}
+
+.oswal-descripcion img {
+    width: 70%;
+    max-width: 900px;
+    height: auto;
+}
+
+.oswal-descripcion p {
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    text-align: center;
+}
+
+/* PRODUCTO */
+.oswal-producto {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    width: 100%;
+    margin: 40px auto;
+}
+
+.oswal-producto-imagen {
+    width: 50%;
+    text-align: center;
+}
+
+.oswal-producto-imagen img {
+    width: 80%;
+    height: auto;
+}
+
+.oswal-producto-texto {
+    width: 50%;
+    color: white;
+    text-align: center;
+}
+
+.oswal-producto-texto h2 {
+    font-size: 35px;
+}
+
+.oswal-producto-texto p {
+    font-size: 18px;
+}
+
+.oswal-producto-texto b {
+    font-size: 25px;
+}
+
+.oswal-producto-texto h1 a {
+    color: #3DCF02;
+    text-decoration: none;
+    font-size: 25px;
+}
+
+/* RESPONSIVE PARA CELULARES */
+@media screen and (max-width: 768px) {
+
+    .oswal-page {
+        padding: 10px;
+    }
+
+    .oswal-titulo h1 {
+        font-size: 35px;
+    }
+
+    /* PANEL VERTICAL */
+    .oswal-panel {
+        flex-direction: column;
+    }
+
+    .oswal-personaje {
+        width: 100%;
+    }
+
+    .oswal-personaje img {
+        width: 65%;
+    }
+
+    .oswal-panel-general {
+        width: 100%;
+    }
+
+    .oswal-panel-general img {
+        width: 100%;
+    }
+
+    /* BOCETO */
+    .oswal-subtitulo h2 {
+        font-size: 27px;
+    }
+
+    .oswal-boceto img {
+        width: 100%;
+    }
+
+    /* DESCRIPCIÓN */
+    .oswal-descripcion img {
+        width: 100%;
+    }
+
+    .oswal-descripcion p {
+        font-size: 15px;
+        padding: 0 10px;
+    }
+
+    /* PRODUCTO VERTICAL */
+    .oswal-producto {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .oswal-producto-imagen {
+        width: 100%;
+    }
+
+    .oswal-producto-imagen img {
+        width: 90%;
+    }
+
+    .oswal-producto-texto {
+        width: 100%;
+    }
+
+    .oswal-producto-texto h2 {
+        font-size: 25px;
+    }
+
+    .oswal-producto-texto p {
+        font-size: 15px;
+    }
+
+    .oswal-producto-texto h1 a {
+        font-size: 22px;
+    }
+
+}

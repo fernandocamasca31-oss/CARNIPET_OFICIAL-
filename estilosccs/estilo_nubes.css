@@ -1,0 +1,22 @@
+@charset "utf-8";
+  .celda-superpuesta {
+    position: relative; /* Crea el contenedor de referencia */
+    width: 200px;       /* Ancho fijo de la celda */
+    height: 200px;      /* Alto fijo de la celda */
+  }
+
+  .celda-superpuesta img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;  /* Evita que la imagen se deforme */
+  }
+
+  .img-encima {
+    position: absolute; /* Saca la imagen del flujo normal */
+    top: 0;
+    left: 0;
+    z-index: 10;        /* Asegura que esté por encima */
+    width: 50% !important; /* Opcional: ajusta el tamaño si es más pequeña */
+    height: 50% !important;
+  }
+/* CSS Document */

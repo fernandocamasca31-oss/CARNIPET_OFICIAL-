@@ -1,0 +1,144 @@
+
+/* CONTENEDOR GENERAL */
+.pagina-personajes {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* TÍTULO */
+.titulo-personajes {
+    color: white;
+    font-family: Impact, sans-serif;
+    font-size: 50px;
+    font-weight: normal;
+    text-align: center;
+    margin: 20px 0 45px;
+}
+
+/* GALERÍA */
+.galeria-personajes {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 335px));
+    justify-content: center;
+    gap: 45px 30px;
+}
+
+/* CADA PERSONAJE */
+.personaje {
+    width: 100%;
+    max-width: 335px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* CONTENEDOR DE IMÁGENES */
+.imagen-hover {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 335 / 400;
+    overflow: hidden;
+}
+
+/* IMAGEN PRINCIPAL */
+.imagen-entrada {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    inset: 0;
+    object-fit: cover;
+    transition: opacity 0.4s ease;
+}
+
+/* IMAGEN SECUNDARIA */
+.imagen-secundaria {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    inset: 0;
+    object-fit: contain;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+/* EFECTO HOVER */
+.imagen-hover:hover .imagen-entrada {
+    opacity: 0;
+}
+
+.imagen-hover:hover .imagen-secundaria {
+    opacity: 1;
+}
+
+/* NOMBRES */
+.personaje h3 {
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    font-weight: normal;
+    margin: 12px 0 0;
+}
+
+
+/* TABLETS */
+@media (max-width: 900px) {
+
+    .galeria-personajes {
+        grid-template-columns: repeat(2, minmax(0, 335px));
+        gap: 35px 25px;
+    }
+
+    .titulo-personajes {
+        font-size: 42px;
+    }
+
+    .personaje h3 {
+        font-size: 26px;
+    }
+}
+
+
+/* CELULARES */
+@media (max-width: 550px) {
+
+    .pagina-personajes {
+        padding: 15px;
+    }
+
+    .titulo-personajes {
+        font-size: 35px;
+        margin: 20px 0 30px;
+    }
+
+    .galeria-personajes {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        gap: 35px;
+    }
+
+    .personaje {
+        width: 100%;
+        max-width: 335px;
+    }
+
+    .imagen-hover {
+        width: 100%;
+        aspect-ratio: 335 / 400;
+    }
+
+    .personaje h3 {
+        font-size: 25px;
+        margin-top: 10px;
+    }
+
+    /* En pantallas táctiles se muestra la carta directamente */
+    .imagen-entrada {
+        opacity: 0;
+    }
+
+    .imagen-secundaria {
+        opacity: 1;
+    }
+}
