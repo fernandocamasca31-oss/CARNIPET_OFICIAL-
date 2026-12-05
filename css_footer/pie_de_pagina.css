@@ -1,0 +1,90 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+}
+
+.container {
+    width: 100%;
+    max-width: 1300px;
+    margin: auto;
+}
+
+.footer {
+    background-image: url("../img/banner_pie.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 60px 40px;
+}
+
+.footer-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.footer-link {
+    flex: 1;
+    min-width: 180px;
+    padding: 15px;
+}
+
+.footer-link h4 {
+    font-size: 15px;
+    font-family: sans-serif;
+    color: rgb(0, 0, 0);
+    display: inline-block;
+    padding-bottom: 10px;
+}
+
+.footer-link ul li a {
+    font-size: 15px;
+    color: white;
+    display: block;
+    margin-bottom: 15px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.footer-link ul li a:hover {
+    color: rgb(0, 0, 0);
+    padding-left: 15px;
+}
+
+.footer-link img {
+    display: block;
+    max-width: 20px;
+    height: 100%;
+    margin: 0px;
+}
+
+.footer-logo {
+    width: 75%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+
+.footer-logo img {
+    width: 500px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+@media (max-width: 950px) {
+    .footer-row {
+        text-align: center;
+        justify-content: center;
+    }
+
+    .footer-link {
+        flex: 0 0 100%;
+        margin-bottom: 29px;
+    }
+}
